@@ -1,4 +1,4 @@
-﻿
+﻿@model RegisterVM 
 
 
 
@@ -29,43 +29,38 @@ License URL: http://creativecommons.org/licenses/by/3.0/
 	<!-- main -->
 	<div class="main-w3layouts wrapper">
 		<h1> Register </h1>
+		<div class="text-danger d-flex justify-content-center" asp-validation-summary="All"></div>
 		<div class="main-agileinfo">
-			<div class="agileits-top">
-				<form action="#" method="post">
+			<div class="agileits-top">     
+				<form  method="post" asp-action="Register">
 					<div class="form-group">
 						<label>Email Adress</label>
-						<input class="form-control">
+						<input asp-for="Email" class="form-control">
+						<span class="text-danger" asp-validation-for="Email"></span>
 					</div>
 					<div class="form-group">
 						<label>Username</label>
-						<input class="form-control">
+						<input asp-for="UserName" class="form-control">
+						<span class="text-danger" asp-validation-for="UserName"></span>
 					</div>
 					<div class="form-group">
 						<label>Fullname</label>
-						<input class="form-control">
+						<input asp-for="FullName" class="form-control">
+						<span class="text-danger" asp-validation-for="FullName"></span>
 					</div>
 					<div class="form-group">
 						<label>Password</label>
-						<input class="form-control">
+						<input asp-for="Password" class="form-control">
+						<span class="text-danger" asp-validation-for="Password"></span>
 					</div>
 					<div class="form-group">
 						<label>Confirm Password</label>
-						<input class="form-control">
+						<input asp-for="ConfrimPassword" class="form-control">
+						<span class="text-danger" asp-validation-for="ConfrimPassword"></span>
 					</div>
-					@* <input class="text" type="text" name="Username" placeholder="Username" required="">
-					<input class="text email" type="email" name="email" placeholder="Email" required="">
-					<input class="text" type="password" name="password" placeholder="Password" required="">
-					<input class="text w3lpass" type="password" name="password" placeholder="Confirm Password" required=""> *@
-					<div class="wthree-text">
-						<label class="anim">
-							<input type="checkbox" class="checkbox" required="">
-							<span>I Agree To The Terms & Conditions</span>
-						</label>
-						<div class="clear"> </div>
-					</div>
+					<a asp-controller="Account" asp-action="Login">Go to Login</a>
 					<input type="submit" value="SIGNUP">
 				</form>
-				<p>Don't have an Account? <a href="#"> Login Now!</a></p>
 			</div>
 		</div>
 		<!-- copyright -->

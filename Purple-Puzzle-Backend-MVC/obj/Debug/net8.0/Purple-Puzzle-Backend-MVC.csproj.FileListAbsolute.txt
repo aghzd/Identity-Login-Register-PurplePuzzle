@@ -253,3 +253,4 @@ C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-BackEnd-MVC\Purple-Puzzle-Backend-
 C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-BackEnd-MVC\Purple-Puzzle-Backend-MVC\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Security.Cryptography.ProtectedData.dll
 C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-BackEnd-MVC\Purple-Puzzle-Backend-MVC\bin\Debug\net8.0\runtimes\win\lib\net7.0\System.Windows.Extensions.dll
 C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-BackEnd-MVC\Purple-Puzzle-Backend-MVC\bin\Debug\net8.0\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+C:\Users\user\Desktop\PB104\MVC\Purple-Puzzle-BackEnd-MVC\Purple-Puzzle-Backend-MVC\obj\Debug\net8.0\Purple-Puzzle-Backend-MVC.sourcelink.json
